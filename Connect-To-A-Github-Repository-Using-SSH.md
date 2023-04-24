@@ -41,8 +41,10 @@ Github has an excellent tutorial on this topic:
 
 Go [here](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/testing-your-ssh-connection) and follow steps 1-3.
 
-If everything worked, you should get a message that looks like: " Hi USERNAME! You've successfully authenticated, but GitHub does not
-provide shell access. "
+If everything worked, you should get a message that looks like: 
+
+" Hi USERNAME! You've successfully authenticated, but GitHub does not provide shell access. "
+
 
 ## Working with repositories
 
